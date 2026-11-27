@@ -1,4 +1,4 @@
-# Aplikasi Manajemen Risiko Pemerintah Daerah (SPIP Terintegrasi BPKP)
+# Aplikasi Manajemen Risiko Pemerintah Daerah (SPIP)
 
 Aplikasi lintas platform berbasis **Flutter** (**Android `.apk`**, **Web**, dan **Windows `.exe`**) yang dirancang mengikuti struktur kertas kerja `MR.xlsx` (Lampiran 5 BPKP — Form 1.a hingga Form 10, KKKA, Peta Risiko 5×5, dan Evaluasi RTP).
 
